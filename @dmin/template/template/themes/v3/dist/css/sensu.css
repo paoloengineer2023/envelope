@@ -1,0 +1,85 @@
+table {
+    zoom: 0.8;
+}
+
+.custom-control-label::before {
+    width: 4rem !important;
+    height: 1.9rem !important;
+    background-color: darkred
+}
+
+.custom-control-label::after {
+    width: 1.5rem!important;
+    height: 1.4rem!important;
+    margin-top: 0.1rem!important;
+    margin-left: 0.1rem!important;
+}
+
+.custom-control-input:checked~.custom-control-label::before {
+    background-color: darkgreen;
+}
+
+.custom-control-input:checked~.custom-control-label::after {
+    transform: translateX(2.1rem)!important;
+    
+}
+
+.custom-control-label {
+    font-size: 1.2rem;
+}
+
+.custom-control-label::before,
+.custom-control-label::after {
+    top: 0.25rem;
+    left: -1.5rem;
+}
+
+
+
+
+/* toggle switch css in admin dashboard */
+.toggle-switch {
+    width: 48px;
+    height: 24px;
+    background-color: #ccc;
+    border-radius: 12px;
+    position: relative;
+    transition: background-color 0.25s ease;
+  }
+
+  .toggle-switch::after {
+    content: '';
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #fff;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.3);
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    transition: left 0.25s ease;
+  }
+
+  #toggleSwitch:checked + .form-check-label .toggle-switch {
+    background-color: #4DBD74;
+  }
+
+  #toggleSwitch:checked + .form-check-label .toggle-switch::after {
+    left: calc(100% - 22px);
+  }
+
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .custom-toggle-switch {
+    padding-left: 0;
+  }
